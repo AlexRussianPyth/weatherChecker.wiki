@@ -2,6 +2,8 @@ Welcome to the weatherChecker wiki!
 
 API endpoints:
 
-/api/v1/weather/forecast
-/api/v1/weather/week/<day of week>
+Current forecast
+/api/v1/weather/
 
+5-day forecast
+/api/v1/weather/forecast
